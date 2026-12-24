@@ -293,6 +293,16 @@ footer a{color:var(--t3);text-decoration:none}
 .r{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
 .r.v{opacity:1;transform:none}
 
+/* ── PROJECTS ── */
+.pj{background:var(--s1);border:1px solid var(--b1);border-radius:18px;padding:1.75rem;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:start}
+.pj-img{display:block;border:1px solid var(--b2);border-radius:12px;overflow:hidden}
+.pj-img img{display:block;width:100%;height:auto}
+.pj .ew{grid-template-columns:1fr}
+.pj-links{display:flex;flex-wrap:wrap;gap:.75rem;margin:0 0 1.2rem}
+.pj-note{font-size:.79rem;color:var(--t2);line-height:1.6;margin-top:1rem}
+.pj a:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
+
 /* responsive */
 @media(max-width:768px){
   .nl,.np{display:none}
@@ -304,6 +314,7 @@ footer a{color:var(--t3);text-decoration:none}
   .bento .bc1,.bento .bc2,.bento .bc3,.bento .bc4,.bento .bc5{grid-column:span 12}
   .bento .bc6{grid-column:span 12;flex-direction:column;gap:1rem}
   .ew{grid-template-columns:1fr}
+  .pj{grid-template-columns:minmax(0,1fr);padding:1.25rem;gap:1.5rem}
   .sk-cols{grid-template-columns:1fr 1fr}
   .cf-grid{grid-template-columns:1fr}
   .tools-grid{grid-template-columns:1fr 1fr}
@@ -394,6 +405,7 @@ footer a{color:var(--t3);text-decoration:none}
   <ul class="nl">
     <li><a href="#impact">Impact</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#caseflex">Case Flex</a></li>
     <li><a href="#certs">Certifications</a></li>
     <li><a href="#tools">Tools</a></li>
@@ -406,6 +418,7 @@ footer a{color:var(--t3);text-decoration:none}
 <div class="mm" id="mm">
   <a href="#impact" onclick="toggleNav()">Impact</a>
   <a href="#experience" onclick="toggleNav()">Experience</a>
+  <a href="#projects" onclick="toggleNav()">Projects</a>
   <a href="#caseflex" onclick="toggleNav()">Case Flex</a>
   <a href="#certs" onclick="toggleNav()">Certifications</a>
   <a href="#tools" onclick="toggleNav()">Tools</a>
@@ -571,6 +584,39 @@ footer a{color:var(--t3);text-decoration:none}
       <div class="etgs">
         <span class="tg">0→1 Product</span><span class="tg c">Digital Transformation</span>
         <span class="tg">Commerce Platforms</span><span class="tg c">Small Business</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="sec" id="projects">
+  <div class="mx">
+    <p class="sl r">Projects</p>
+    <h2 class="sh2 r">FadeSignal: Spot Customers Before They Leave</h2>
+    <p class="ss r">Customers rarely say they are leaving. They just order a little less each week. I built a working prototype that notices.</p>
+    <div class="pj r">
+      <a class="pj-img" href="https://orgfarm-aefc107314-dev-ed.develop.my.site.com/fadesignal/" target="_blank" rel="noopener"><img src="fadesignal.jpg" width="1257" height="874" loading="lazy" alt="FadeSignal demo showing a scorecard, four accounts to call and one account's falling orders"></a>
+      <div>
+        <div class="eh">
+          <div><div class="er">From idea to working public demo</div><div class="eco">Salesforce and Agentforce prototype</div></div>
+          <span class="ep">December 2026</span>
+        </div>
+        <p class="esum">FadeSignal finds accounts that are ordering well below their own normal, tells the seller who to call and why, and drafts the outreach.</p>
+        <div class="ew">
+          <div class="ewi"><span><strong>A rule sellers can check:</strong> orders stay 20% or more below the account's own 13-week normal for 3 weeks in a row</span></div>
+          <div class="ewi"><span><strong>Built end to end:</strong> detection, seller tasks, a ranked call list, a scorecard and an AI assistant</span></div>
+          <div class="ewi"><span><strong>AI drafts, people send:</strong> the assistant has no action that contacts a customer</span></div>
+          <div class="ewi"><span><strong>Tested before publishing:</strong> review caught drafts greeting customers by the seller's name. After the fix, all 8 test drafts were right</span></div>
+        </div>
+        <div class="pj-links">
+          <a class="bm" href="https://orgfarm-aefc107314-dev-ed.develop.my.site.com/fadesignal/" target="_blank" rel="noopener">Try the live demo</a>
+          <a class="bg" href="https://github.com/YukiSheikh/ProjectLab-FadeSignal" target="_blank" rel="noopener">See the code</a>
+        </div>
+        <div class="etgs">
+          <span class="tg">Agentforce</span><span class="tg c">Apex and Flow</span><span class="tg">Lightning Web Components</span><span class="tg c">Experience Cloud</span>
+        </div>
+        <p class="pj-note">Portfolio prototype with a fictional company and sample data. Built with AI-assisted development.</p>
       </div>
     </div>
   </div>
