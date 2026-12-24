@@ -603,8 +603,35 @@ footer a{color:var(--t3);text-decoration:none}
 <section class="sec" id="projects">
   <div class="mx">
     <p class="sl r">Projects</p>
-    <h2 class="sh2 r">FadeSignal: Spot Customers Before They Leave</h2>
-    <p class="ss r">Customers rarely say they are leaving. They just order a little less each week. I built a working prototype that notices.</p>
+    <h2 class="sh2 r">FairReturn: Is This AI Agent Safe to Launch?</h2>
+    <p class="ss r">I built an AI agent that handles store returns, and the tests that decide if it is ready. It got 27 of 30 unseen cases right. I still said no.</p>
+    <div class="pj r">
+      <a class="pj-img" href="https://yukisheikh.github.io/ProductLab-FairReturn/" target="_blank" rel="noopener"><img src="fairreturn.jpg" width="1262" height="812" loading="lazy" alt="FairReturn page showing the final test scores and a launch decision stamped Not ready"></a>
+      <div>
+        <div class="eh">
+          <div><div class="er">From policies to a launch decision</div><div class="eco">Agentic AI, RAG and evals for retail</div></div>
+          <span class="ep">December 2026</span>
+        </div>
+        <p class="esum">FairReturn reads a customer's message, finds the policy that applies and proposes a decision. Fixed rules in code control the money.</p>
+        <div class="ew">
+          <div class="ewi"><span><strong>RAG:</strong> it searches the store's policies by meaning, drops expired ones, and names the policy behind each decision</span></div>
+          <div class="ewi"><span><strong>Three AI passes per case:</strong> read the message, propose a decision, write the opening line. Code checks each one</span></div>
+          <div class="ewi"><span><strong>Evals:</strong> five measures with the bar set first. Four practice passes took correct decisions from 67% to 94% on 70 cases</span></div>
+          <div class="ewi"><span><strong>One fair final test:</strong> 90% right on 30 held-back cases, but it missed two of the five bars</span></div>
+          <div class="ewi"><span><strong>Why it stopped:</strong> it approved an exchange that was out of stock and denied a case a person should have reviewed</span></div>
+        </div>
+        <div class="pj-links">
+          <a class="bm" href="https://yukisheikh.github.io/ProductLab-FairReturn/" target="_blank" rel="noopener">Try the recorded cases</a>
+          <a class="bg" href="https://github.com/YukiSheikh/ProductLab-FairReturn" target="_blank" rel="noopener">See the code</a>
+        </div>
+        <div class="etgs">
+          <span class="tg">LangGraph</span><span class="tg c">Databricks AI Search</span><span class="tg">MLflow</span><span class="tg c">Evals</span>
+        </div>
+        <p class="pj-note">Portfolio prototype with a fictional store and made-up data. Built with AI-assisted development.</p>
+      </div>
+    </div>
+    <h2 class="sh2 r" style="margin-top:4rem">FadeSignal: Spot Customers Before They Leave</h2>
+    <p class="ss r">Customers rarely say they are leaving. They just order a little less each week. I built a working prototype that notices, for companies that sell to other businesses (B2B).</p>
     <div class="pj r">
       <a class="pj-img" href="https://orgfarm-aefc107314-dev-ed.develop.my.site.com/fadesignal/" target="_blank" rel="noopener"><img src="fadesignal.jpg" width="1257" height="874" loading="lazy" alt="FadeSignal demo showing a scorecard, four accounts to call and one account's falling orders"></a>
       <div>
@@ -614,6 +641,8 @@ footer a{color:var(--t3);text-decoration:none}
         </div>
         <p class="esum">FadeSignal finds accounts that are ordering well below their own normal, tells the seller who to call and why, and drafts the outreach.</p>
         <div class="ew">
+          <div class="ewi"><span><strong>Where it fits:</strong> a Lead becomes an Opportunity, the deal is won, and the customer stays as an Account for years. FadeSignal watches that last, longest stage</span></div>
+          <div class="ewi"><span><strong>Who it helps:</strong> marketing brings in leads and sales wins deals. FadeSignal helps account owners keep the customers they won</span></div>
           <div class="ewi"><span><strong>A rule sellers can check:</strong> orders stay 20% or more below the account's own 13-week normal for 3 weeks in a row</span></div>
           <div class="ewi"><span><strong>Built end to end:</strong> detection, seller tasks, a ranked call list, a scorecard and an AI assistant</span></div>
           <div class="ewi"><span><strong>AI drafts, people send:</strong> the assistant has no action that contacts a customer</span></div>
