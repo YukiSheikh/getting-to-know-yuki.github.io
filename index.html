@@ -315,6 +315,8 @@ footer a{color:var(--t3);text-decoration:none}
   .bento .bc6{grid-column:span 12;flex-direction:column;gap:1rem}
   .ew{grid-template-columns:1fr}
   .pj{grid-template-columns:minmax(0,1fr);padding:1.25rem;gap:1.5rem}
+  .cp{white-space:normal;max-width:100%}
+  .cp .ci,.cp .cnt{flex-shrink:0}
   .sk-cols{grid-template-columns:1fr 1fr}
   .cf-grid{grid-template-columns:1fr}
   .tools-grid{grid-template-columns:1fr 1fr}
@@ -396,6 +398,14 @@ footer a{color:var(--t3);text-decoration:none}
   .dbar-lbl{width:120px;font-size:.7rem}
 }
 
+
+/* Keep everything inside the screen on small sizes */
+@media(max-width:1320px){.bf1,.bf3{right:-8%}.bf2{left:-8%}}
+@media(max-width:768px){.bf1,.bf3{right:0}.bf2{left:0}}
+@media(max-width:480px){
+  .ew,.kpi-top,.kpi-bottom{grid-template-columns:minmax(0,1fr)}
+  .ewi{overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
