@@ -319,9 +319,9 @@ footer a{color:var(--t3);text-decoration:none}
 .gp{font-size:.82rem;font-weight:700;color:#fff;background:var(--ac);border-radius:100px;padding:.35rem .9rem}
 .gc.no .gp,.gc.yes .gp{display:none}
 .gc.no .gb,.gc.yes .gb{cursor:default;padding-bottom:0}
-.gr{padding:0 1.5rem 1.5rem;font-size:.9rem;line-height:1.6;color:var(--t2)}
-.gr strong{color:var(--t1)}.gr a{display:inline-block;margin-top:.6rem;color:var(--cy);font-weight:700;text-decoration:none}
-.gr a:hover{text-decoration:underline}
+.gv{padding:0 1.5rem 1.5rem;font-size:.9rem;line-height:1.6;color:var(--t2)}
+.gv strong{color:var(--t1)}.gv a{display:inline-block;margin-top:.6rem;color:var(--cy);font-weight:700;text-decoration:none}
+.gv a:hover{text-decoration:underline}
 .gc.yes{background:#fff6df;box-shadow:0 0 0 3px #f2b63d}
 .gc.no{animation:gno .35s}.gc.yes{animation:gyes .45s}
 @keyframes gno{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
@@ -513,15 +513,15 @@ footer a{color:var(--t3);text-decoration:none}
     <div class="gg r">
       <div class="gc" data-k="drivecue">
         <button type="button" class="gb" aria-expanded="false" aria-controls="g-drivecue"><span class="gi" aria-hidden="true">🚗</span><span class="gn">DriveCue</span><span class="gd">Books car repairs without phone tag</span><span class="gp">This one?</span></button>
-        <div class="gr" id="g-drivecue" hidden><p><strong>Not this one.</strong> It got 29 of 30 unseen cases fully right, and all four dangerous ones went to a person.</p><a href="#p-drivecue">See DriveCue →</a></div>
+        <div class="gv" id="g-drivecue" hidden><p><strong>Not this one.</strong> It got 29 of 30 unseen cases fully right, and all four dangerous ones went to a person.</p><a href="#p-drivecue">See DriveCue →</a></div>
       </div>
       <div class="gc" data-k="fairreturn">
         <button type="button" class="gb" aria-expanded="false" aria-controls="g-fairreturn"><span class="gi" aria-hidden="true">📦</span><span class="gn">FairReturn</span><span class="gd">Decides if a store should accept a return</span><span class="gp">This one?</span></button>
-        <div class="gr" id="g-fairreturn" hidden><p><strong>This is the one.</strong> It got 27 of 30 unseen cases right, but it missed two of the five bars I set first. So I said no.</p><a href="#p-fairreturn">See why I said no →</a></div>
+        <div class="gv" id="g-fairreturn" hidden><p><strong>This is the one.</strong> It got 27 of 30 unseen cases right, but it missed two of the five bars I set first. So I said no.</p><a href="#p-fairreturn">See why I said no →</a></div>
       </div>
       <div class="gc" data-k="fadesignal">
         <button type="button" class="gb" aria-expanded="false" aria-controls="g-fadesignal"><span class="gi" aria-hidden="true">📉</span><span class="gn">FadeSignal</span><span class="gd">Spots business customers before they leave</span><span class="gp">This one?</span></button>
-        <div class="gr" id="g-fadesignal" hidden><p><strong>Not this one.</strong> Testing caught drafts that greeted customers by the wrong name. After the fix, all 8 test drafts were right.</p><a href="#p-fadesignal">See FadeSignal →</a></div>
+        <div class="gv" id="g-fadesignal" hidden><p><strong>Not this one.</strong> Testing caught drafts that greeted customers by the wrong name. After the fix, all 8 test drafts were right.</p><a href="#p-fadesignal">See FadeSignal →</a></div>
       </div>
     </div>
     <p class="gm r" id="gm" role="status">All three are made-up use cases from everyday life, and you can explore each one.</p>
@@ -1404,7 +1404,7 @@ document.querySelectorAll('.r').forEach(el=>ro.observe(el));
   const cards=[...document.querySelectorAll('.gc')],msg=document.getElementById('gm');
   const show=c=>{
     c.classList.add(c.dataset.k==='fairreturn'?'yes':'no');
-    c.querySelector('.gr').hidden=false;
+    c.querySelector('.gv').hidden=false;
     c.querySelector('.gb').setAttribute('aria-expanded','true');
   };
   cards.forEach(c=>c.querySelector('.gb').addEventListener('click',()=>{
