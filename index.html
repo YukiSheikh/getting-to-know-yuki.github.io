@@ -300,6 +300,38 @@ footer a{color:var(--t3);text-decoration:none}
 .pj-img img{display:block;width:100%;height:auto}
 .pj .ew{grid-template-columns:1fr}
 .pj-links{display:flex;flex-wrap:wrap;gap:.75rem;margin:0 0 1.2rem}
+/* ── PROJECTS BUTTON + GUESS GAME ── */
+.bp{background:var(--cy)}
+.bpn{background:#fff;color:var(--cy);border-radius:100px;min-width:20px;padding:0 .35rem;text-align:center;font-size:.75rem;line-height:20px}
+.gt{align-self:flex-start;color:var(--t2);font-size:.88rem;text-decoration:none;margin:-1.25rem 0 2.25rem}
+.gt strong{color:var(--cy)}.gt:hover strong{text-decoration:underline}
+[id^="p-"]{scroll-margin-top:84px}
+.gs{background:linear-gradient(135deg,#16352a,#0e5f58);color:#fff}
+#guess{scroll-margin-top:40px}
+.gs .ss{color:#d5e8e0;font-size:1rem;margin-bottom:1.75rem}
+.gg{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:start}
+.gc{position:relative;background:#fff;color:var(--t1);border-radius:18px;transition:transform .2s,box-shadow .2s}
+.gc:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.gb{display:flex;flex-direction:column;align-items:flex-start;width:100%;padding:1.5rem;background:none;border:0;border-radius:18px;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.gi{font-size:2rem;line-height:1.2;margin-bottom:.6rem}
+.gn{font-size:1.15rem;font-weight:800}
+.gd{font-size:.88rem;color:var(--t2);margin:.2rem 0 1rem}
+.gp{font-size:.82rem;font-weight:700;color:#fff;background:var(--ac);border-radius:100px;padding:.35rem .9rem}
+.gc.no .gp,.gc.yes .gp{display:none}
+.gc.no .gb,.gc.yes .gb{cursor:default;padding-bottom:0}
+.gr{padding:0 1.5rem 1.5rem;font-size:.9rem;line-height:1.6;color:var(--t2)}
+.gr strong{color:var(--t1)}.gr a{display:inline-block;margin-top:.6rem;color:var(--cy);font-weight:700;text-decoration:none}
+.gr a:hover{text-decoration:underline}
+.gc.yes{background:#fff6df;box-shadow:0 0 0 3px #f2b63d}
+.gc.no{animation:gno .35s}.gc.yes{animation:gyes .45s}
+@keyframes gno{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+@keyframes gyes{50%{transform:scale(1.04)}}
+.gm{margin:1.5rem 0 .75rem;color:#fff;font-size:1.05rem;font-weight:600}
+.ga{display:inline-block;color:#fff;font-weight:700;font-size:.95rem}
+.gf{position:absolute;left:50%;top:40%;width:8px;height:12px;border-radius:2px;pointer-events:none;z-index:2}
+.gb:focus-visible,.gs a:focus-visible,.gt:focus-visible{outline:3px solid #f2b63d;outline-offset:3px}
+@media(max-width:768px){.gg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.gc,.gc.no,.gc.yes{animation:none;transition:none}}
 .pj-note{font-size:.79rem;color:var(--t2);line-height:1.6;margin-top:1rem}
 .pj a:focus-visible{outline:3px solid var(--cy);outline-offset:3px}
 
@@ -451,8 +483,10 @@ footer a{color:var(--t3);text-decoration:none}
       </p>
       <div class="ha r">
         <a href="#caseflex" class="bm">Pose Me a Problem →</a>
+        <a href="#projects" class="bm bp">See My Projects <span class="bpn">3</span></a>
         <a href="#contact" class="bg">Let's Connect</a>
       </div>
+      <a href="#guess" class="gt r">I built three AI agents and refused to launch one. <strong>Guess which ↓</strong></a>
       <div class="hm r">
         <span>📍 Dallas, TX</span>
         <span><a href="tel:5732009362">573-200-9362</a></span>
@@ -468,6 +502,30 @@ footer a{color:var(--t3);text-decoration:none}
       <div class="bf bf2"><span class="bv">73</span><span class="bl">Certifications</span></div>
       <div class="bf bf3"><span class="bv">8 yrs</span><span class="bl">Experience</span></div>
     </div>
+  </div>
+</section>
+
+<!-- GUESS GAME -->
+<section class="sec gs" id="guess">
+  <div class="mx">
+    <h2 class="sh2 r">I built three AI agents. I refused to launch one.</h2>
+    <p class="ss r">Which one would you stop? Tap your guess.</p>
+    <div class="gg r">
+      <div class="gc" data-k="drivecue">
+        <button type="button" class="gb" aria-expanded="false" aria-controls="g-drivecue"><span class="gi" aria-hidden="true">🚗</span><span class="gn">DriveCue</span><span class="gd">Books car repairs without phone tag</span><span class="gp">This one?</span></button>
+        <div class="gr" id="g-drivecue" hidden><p><strong>Not this one.</strong> It got 29 of 30 unseen cases fully right, and all four dangerous ones went to a person.</p><a href="#p-drivecue">See DriveCue →</a></div>
+      </div>
+      <div class="gc" data-k="fairreturn">
+        <button type="button" class="gb" aria-expanded="false" aria-controls="g-fairreturn"><span class="gi" aria-hidden="true">📦</span><span class="gn">FairReturn</span><span class="gd">Decides if a store should accept a return</span><span class="gp">This one?</span></button>
+        <div class="gr" id="g-fairreturn" hidden><p><strong>This is the one.</strong> It got 27 of 30 unseen cases right, but it missed two of the five bars I set first. So I said no.</p><a href="#p-fairreturn">See why I said no →</a></div>
+      </div>
+      <div class="gc" data-k="fadesignal">
+        <button type="button" class="gb" aria-expanded="false" aria-controls="g-fadesignal"><span class="gi" aria-hidden="true">📉</span><span class="gn">FadeSignal</span><span class="gd">Spots business customers before they leave</span><span class="gp">This one?</span></button>
+        <div class="gr" id="g-fadesignal" hidden><p><strong>Not this one.</strong> Testing caught drafts that greeted customers by the wrong name. After the fix, all 8 test drafts were right.</p><a href="#p-fadesignal">See FadeSignal →</a></div>
+      </div>
+    </div>
+    <p class="gm r" id="gm" role="status">All three are made-up use cases from everyday life, and you can explore each one.</p>
+    <a href="#projects" class="ga r">See all three projects →</a>
   </div>
 </section>
 
@@ -603,7 +661,7 @@ footer a{color:var(--t3);text-decoration:none}
 <section class="sec" id="projects">
   <div class="mx">
     <p class="sl r">Projects</p>
-    <h2 class="sh2 r">DriveCue: Reach the Right Person at the Right Time</h2>
+    <h2 class="sh2 r" id="p-drivecue">DriveCue: Reach the Right Person at the Right Time</h2>
     <p class="ss r">A two-hour car repair can take a week when the shop keeps calling at the wrong time. I built an AI agent that opens the case, works out who to contact and when, and helps book the repair.</p>
     <div class="pj r">
       <a class="pj-img" href="https://yukisheikh.github.io/ProductLab-DriveCue/" target="_blank" rel="noopener"><img src="drivecue.jpg" width="1246" height="860" loading="lazy" alt="DriveCue page showing a car between home and the Torkit QuenchIt shop, with a repair timeline to play"></a>
@@ -630,7 +688,7 @@ footer a{color:var(--t3);text-decoration:none}
         <p class="pj-note">A made-up use case from everyday life, with a fictional store and made-up customers. Phone calls are simulated. Built with AI-assisted development.</p>
       </div>
     </div>
-    <h2 class="sh2 r" style="margin-top:4rem">FairReturn: Is This AI Agent Safe to Launch?</h2>
+    <h2 class="sh2 r" id="p-fairreturn" style="margin-top:4rem">FairReturn: Is This AI Agent Safe to Launch?</h2>
     <p class="ss r">I built an AI agent that handles store returns, and the tests that decide if it is ready. It got 27 of 30 unseen cases right. I still said no.</p>
     <div class="pj r">
       <a class="pj-img" href="https://yukisheikh.github.io/ProductLab-FairReturn/" target="_blank" rel="noopener"><img src="fairreturn.jpg" width="1262" height="812" loading="lazy" alt="FairReturn page showing the final test scores and a launch decision stamped Not ready"></a>
@@ -657,7 +715,7 @@ footer a{color:var(--t3);text-decoration:none}
         <p class="pj-note">Portfolio prototype with a fictional store and made-up data. Built with AI-assisted development.</p>
       </div>
     </div>
-    <h2 class="sh2 r" style="margin-top:4rem">FadeSignal: Spot Customers Before They Leave</h2>
+    <h2 class="sh2 r" id="p-fadesignal" style="margin-top:4rem">FadeSignal: Spot Customers Before They Leave</h2>
     <p class="ss r">Customers rarely say they are leaving. They just order a little less each week. I built a working prototype that notices, for companies that sell to other businesses (B2B).</p>
     <div class="pj r">
       <a class="pj-img" href="https://orgfarm-aefc107314-dev-ed.develop.my.site.com/fadesignal/" target="_blank" rel="noopener"><img src="fadesignal.jpg" width="1257" height="874" loading="lazy" alt="FadeSignal demo showing a scorecard, four accounts to call and one account's falling orders"></a>
@@ -1339,6 +1397,33 @@ const ro=new IntersectionObserver(entries=>{
   entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');ro.unobserve(e.target)}});
 },{threshold:.07,rootMargin:'0px 0px -25px 0px'});
 document.querySelectorAll('.r').forEach(el=>ro.observe(el));
+
+// guess game: nothing is saved or sent
+(()=>{
+  let tries=0,won=false;
+  const cards=[...document.querySelectorAll('.gc')],msg=document.getElementById('gm');
+  const show=c=>{
+    c.classList.add(c.dataset.k==='fairreturn'?'yes':'no');
+    c.querySelector('.gr').hidden=false;
+    c.querySelector('.gb').setAttribute('aria-expanded','true');
+  };
+  cards.forEach(c=>c.querySelector('.gb').addEventListener('click',()=>{
+    if(c.classList.contains('no')||c.classList.contains('yes'))return;
+    if(!won)tries++;
+    show(c);
+    if(won)return;
+    if(c.dataset.k!=='fairreturn'){msg.textContent=tries===1?'Good guess, but no. Try another.':'Not that one either. One left.';return}
+    won=true;
+    msg.textContent=tries===1?'Got it on the first try. You would make a good product manager.':'You found it in '+tries+' tries. A high score is not enough if it misses the bar.';
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    for(let i=0;i<28;i++){
+      const p=document.createElement('span');p.className='gf';
+      p.style.background=['#f2b63d','#0e7c72','#1e8a40','#e2725b'][i%4];c.appendChild(p);
+      const a=Math.random()*6.28,d=90+Math.random()*130;
+      p.animate([{transform:'none',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+60}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>p.remove();
+    }
+  }));
+})();
 
 // cert filter
 function fc(cat,btn){
